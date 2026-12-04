@@ -198,7 +198,7 @@ int bispectrum(double _Complex *ft_map1,double _Complex *ft_map2,double _Complex
 			}
 
 			//Bounds check
-			if(ky2>=size_y || kx2<=-size_y || kx2>=size_y){
+			if(ky2>=size_y || kx2<=-size_y || kx2>=size_y || kx2<=-size_x || kx2>=size_x){
 				continue;
 			}
 
@@ -221,7 +221,7 @@ int bispectrum(double _Complex *ft_map1,double _Complex *ft_map2,double _Complex
 			}
 
 			//Bounds check
-			if(ky3>=size_y || kx3<=-size_y || kx3>=size_y){
+			if(ky3>=size_y || kx3<=-size_y || kx3>=size_y || kx3<=-size_x || kx3>=size_x){
 				continue;
 			}
 
